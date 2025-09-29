@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страхова Компанія </title>
+    <!-- Завантаження Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Конфігурація Tailwind для використання шрифту Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#0056b3', // Темно-синій
+                        'secondary': '#4CAF50', // Зелений
+                        'accent': '#FFD700', // Золотий
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Додаткові стилі для плавної прокрутки */
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+        }
+        /* Стилі для фокусу на елементах форми */
+        .input-focus:focus {
+            border-color: #0056b3;
+            box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Навігаційна панель -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <a href="#hero" class="text-2xl font-bold text-primary hover:text-blue-700 transition duration-300">Страхова Компанія</a>
+        <div class="space-x-4">
+            <a href="#services" class="text-gray-600 hover:text-primary font-medium transition duration-300">Послуги</a>
+            <a href="#calculator" class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-green-600 transition duration-300 shadow-lg">Калькулятор</a>
+        </div>
+    </nav>
+</header>
+
+<!-- Секція 1: Головний банер (Hero) -->
+<section id="hero" class="bg-primary text-white py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+            Ваш спокій — наша <span class="text-accent">відповідальність</span>.
+        </h1>
+        <p class="text-xl md:text-2xl mb-8 opacity-90">
+            Комплексне страхування для захисту вашого життя, майна та бізнесу.
+        </p>
+        <a href="#calculator" class="bg-accent text-primary font-bold px-8 py-3 rounded-xl text-lg hover:bg-yellow-400 transition duration-300 transform hover:scale-105 inline-block shadow-xl">
+            Розрахувати вартість поліса
+        </a>
+    </div>
+</section>
+
+<!-- Секція 2: Послуги -->
+<section id="services" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">Наші ключові страхові продукти</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Картка 1: Автострахування -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                <svg class="w-10 h-10 text-primary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4 -4m6 2a9 9 0 11-18 0a9 9 0 0118 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18V6"></path></svg>
+                <h3 class="text-xl font-semibold mb-3">Авто (КАСКО та ОСЦПВ)</h3>
+                <p class="text-gray-600">Повний захист вашого транспортного засобу від ДТП, угону, стихійних лих. Швидке врегулювання збитків та цілодобова підтримка.</p>
+            </div>
+
+            <!-- Картка 2: Страхування Здоров'я -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                <svg class="w-10 h-10 text-secondary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                <h3 class="text-xl font-semibold mb-3">Здоров'я та Життя</h3>
+                <p class="text-gray-600">Фінансова підтримка у випадку хвороби, травми чи нещасного випадку. Доступ до найкращих приватних клінік та лікарів.</p>
+            </div>
+
+            <!-- Картка 3: Страхування Житла -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
+                <svg class="w-10 h-10 text-accent mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7l7 7m-15 11v6a1 1 0 001 1h4a1 1 0 001-1v-6m-4 0h8"></path></svg>
+                <h3 class="text-xl font-semibold mb-3">Житло та Майно</h3>
+                <p class="text-gray-600">Захистіть свій будинок, квартиру та майно від пожежі, затоплення, крадіжки та інших непередбачених подій.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Секція 3: Калькулятор -->
+<section id="calculator" class="py-16 md:py-24 bg-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gray-900">Розрахуйте вартість поліса</h2>
+        <div class="bg-white p-8 md:p-10 rounded-2xl shadow-2xl border border-gray-200">
+
+            <form id="insurance-form" class="space-y-6">
+
+                <!-- Вибір типу страхування -->
+                <div>
+                    <label for="insuranceType" class="block text-lg font-medium text-gray-700 mb-2">1. Оберіть тип страхування:</label>
+                    <select id="insuranceType" class="w-full p-3 border border-gray-300 rounded-lg input-focus appearance-none bg-white">
+                        <option value="" disabled selected>-- Виберіть продукт --</option>
+                        <option value="car">Авто (КАСКО)</option>
+                        <option value="health">Здоров'я (ДМС)</option>
+                        <option value="home">Житло (Майно)</option>
+                    </select>
+                </div>
+
+                <!-- Вибір терміну -->
+                <div>
+                    <label for="policyTerm" class="block text-lg font-medium text-gray-700 mb-2">2. Оберіть термін поліса:</label>
+                    <select id="policyTerm" class="w-full p-3 border border-gray-300 rounded-lg input-focus appearance-none bg-white">
+                        <option value="" disabled selected>-- Виберіть термін --</option>
+                        <option value="6">6 місяців</option>
+                        <option value="12">1 рік</option>
+                        <option value="24">2 роки</option>
+                    </select>
+                </div>
+
+                <!-- Введення страхової суми -->
+                <div>
+                    <label for="sumInsured" class="block text-lg font-medium text-gray-700 mb-2">3. Введіть бажану страхову суму (UAH):</label>
+                    <input type="number" id="sumInsured" min="10000" step="5000" placeholder="Наприклад, 100000" class="w-full p-3 border border-gray-300 rounded-lg input-focus" value="100000">
+                    <p class="mt-1 text-sm text-gray-500">Мінімальна сума: 10 000 UAH.</p>
+                </div>
+            </form>
+
+            <!-- Кнопка Розрахувати -->
+            <div class="mt-8 text-center">
+                <button onclick="calculateCost()" class="w-full md:w-auto bg-primary text-white font-bold px-12 py-4 rounded-xl text-xl hover:bg-blue-700 transition duration-300 transform hover:scale-[1.02] shadow-xl">
+                    Розрахувати
+                </button>
+            </div>
+
+            <!-- Результат розрахунку -->
+            <div id="resultBox" class="mt-10 p-6 bg-green-50 border-l-4 border-secondary rounded-lg shadow-inner hidden">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Орієнтовна вартість поліса:</h3>
+                <p class="text-4xl font-extrabold text-secondary">
+                    <span id="estimatedCost">0</span> UAH
+                </p>
+                <p class="mt-3 text-gray-600 text-sm">Цей розрахунок є орієнтовним. Для отримання точної ціни, будь ласка, зв'яжіться з нашим менеджером.</p>
+            </div>
+
+            <!-- Повідомлення про помилку -->
+            <div id="errorBox" class="mt-8 p-4 bg-red-100 border-l-4 border-red-500 text-red-700 rounded-lg hidden">
+                <p id="errorMessage" class="font-medium">Будь ласка, заповніть усі поля для розрахунку.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="bg-gray-800 text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p>&copy; 2025 Страхова Компанія . Всі права захищені.</p>
+        <p class="mt-2 text-sm text-gray-400">Контакти: +38 (044) 00 00 00  </p>
+    </div>
+</footer>
+
+<script>
+    // Калькулятор страхового платежу
+    function calculateCost() {
+        // 1. Отримання значень з полів форми
+        const typeSelect = document.getElementById('insuranceType');
+        const termSelect = document.getElementById('policyTerm');
+        const sumInput = document.getElementById('sumInsured');
+
+        const insuranceType = typeSelect.value;
+        const policyTerm = parseInt(termSelect.value);
+        const sumInsured = parseFloat(sumInput.value);
+
+        const resultBox = document.getElementById('resultBox');
+        const errorBox = document.getElementById('errorBox');
+        const errorMessage = document.getElementById('errorMessage');
+
+        // Сховати попередні повідомлення
+        resultBox.classList.add('hidden');
+        errorBox.classList.add('hidden');
+
+        // 2. Валідація вхідних даних
+        if (!insuranceType || !policyTerm || isNaN(sumInsured) || sumInsured < 10000) {
+            errorMessage.textContent = "Будь ласка, заповніть усі поля коректно. Мінімальна страхова сума: 10 000 UAH.";
+            errorBox.classList.remove('hidden');
+            return;
+        }
+
+        // 3. Визначення базової річної ставки (у % від суми)
+        let baseRatePercent;
+        switch (insuranceType) {
+            case 'car':
+                baseRatePercent = 3.5; // 3.5% річних для Авто (КАСКО)
+                break;
+            case 'health':
+                baseRatePercent = 2.0; // 2.0% річних для Здоров'я
+                break;
+            case 'home':
+                baseRatePercent = 1.0; // 1.0% річних для Житла
+                break;
+            default:
+                baseRatePercent = 0;
+        }
+
+        // 4. Визначення коефіцієнта за термін (Термін в місяцях)
+        let termMultiplier;
+        switch (policyTerm) {
+            case 6:
+                termMultiplier = 0.55; // Знижка за короткий термін (55% від річної ціни)
+                break;
+            case 12:
+                termMultiplier = 1.0;  // Річний термін - базова ціна
+                break;
+            case 24:
+                termMultiplier = 1.8;  // Знижка за лояльність на 2 роки (1.8 * річна ціна)
+                break;
+            default:
+                termMultiplier = 0;
+        }
+
+        // 5. Формула розрахунку
+        // Річна ціна = Сума * (Базова Ставка / 100)
+        // Ціна за поліс = Річна Ціна * Коефіцієнт Терміну
+        const annualCost = sumInsured * (baseRatePercent / 100);
+        const estimatedCost = annualCost * termMultiplier;
+
+        // 6. Відображення результату
+        const formattedCost = Math.round(estimatedCost).toLocaleString('uk-UA', { minimumFractionDigits: 0 });
+        document.getElementById('estimatedCost').textContent = formattedCost;
+
+        resultBox.classList.remove('hidden');
+
+        // 7. Прокрутка до результату
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // Автоматичний розрахунок при зміні полів (для зручності)
+    document.addEventListener('DOMContentLoaded', () => {
+        const formElements = document.querySelectorAll('#insurance-form select, #insurance-form input');
+        formElements.forEach(element => {
+            element.addEventListener('change', calculateCost);
+            element.addEventListener('input', calculateCost);
+        });
+
+        // Виконати перший розрахунок при завантаженні, якщо поля заповнені
+        // (встановлено дефолтні значення у формі)
+        calculateCost();
+    });
+</script>
+</body>
+</html>
